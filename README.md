@@ -16,6 +16,8 @@ The site is configured for `myopalvilla.com`. Asset paths are rooted at `/`, whi
 
 The live site is published at https://myopalvilla.com.
 
+Deploy check: 2026-12-31.
+
 DNS at the registrar:
 
 | Type | Host | Value |
