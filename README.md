@@ -14,6 +14,8 @@ There is no booking engine and no payment collection. The primary button opens a
 
 The site is configured for `myopalvilla.com`. Asset paths are rooted at `/`, which is correct for that domain.
 
+The live site is published at https://myopalvilla.com.
+
 DNS at the registrar:
 
 | Type | Host | Value |
